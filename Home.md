@@ -5,6 +5,7 @@ Welcome to the code-companion wiki!
 * https://github.com/jlord/git-it-electron
 * https://nodeschool.io/
 * http://rubykoans.com/
+* https://try.github.io/
 
 ## Online Learning
 
@@ -12,4 +13,10 @@ Welcome to the code-companion wiki!
 * https://egghead.io
 * https://codecademy.com/
 * https://laracasts.com
-* https://try.github.io/
+* https://codeschool.com
+* https://eventedmind.com
+* https://frontendmasters.com/
+* https://www.freecodecamp.com/
+* https://khanacademy.com
+* https://mijingo.com
+* https://tutsplus.com
