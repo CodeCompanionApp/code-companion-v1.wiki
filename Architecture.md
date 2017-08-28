@@ -1,5 +1,3 @@
-# Code Companion Architecture
-
 ## Components
 
 - [ ] 1. **Electron Desktop App** ⚡️ (`@code-companion/desktop-app`) <br>
