@@ -1,3 +1,5 @@
+A place to coordinate the high level plans and architecture of Code Companion.
+
 ## Components
 
 - [ ] 1. **Electron Desktop App** ⚡️ (`@code-companion/desktop-app`) <br>
