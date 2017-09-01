@@ -24,3 +24,4 @@ Welcome to the code-companion wiki!
 # Nice documentation (design/structure/etc)
 
 * https://sketchapp.com/learn/documentation/
+* https://www.mapbox.com/help/
