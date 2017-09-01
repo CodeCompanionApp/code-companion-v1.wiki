@@ -20,3 +20,7 @@ Welcome to the code-companion wiki!
 * https://khanacademy.com
 * https://mijingo.com
 * https://tutsplus.com
+
+# Nice documentation (design/structure/etc)
+
+* https://sketchapp.com/learn/documentation/
