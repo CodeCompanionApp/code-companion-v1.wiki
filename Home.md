@@ -1,6 +1,6 @@
 Welcome to the code-companion wiki!
 
-## Similar Ideas / Inspiration
+## Similar Ideas / Desktop Apps
 
 * https://github.com/jlord/git-it-electron
 * https://nodeschool.io/
@@ -34,6 +34,7 @@ Welcome to the code-companion wiki!
 * https://free.codebashing.com/
 * https://coursera.org/
 * https://skillshare.com
+* https://rubymonk.com/
 
 
 ## Learning apps
