@@ -19,19 +19,22 @@ Welcome to the code-companion wiki!
 * https://codeschool.com
 * https://eventedmind.com
 * https://frontendmasters.com/
-* https://www.freecodecamp.com/
+* https://freecodecamp.com/
 * https://khanacademy.com
 * https://mijingo.com
 * https://tutsplus.com
 * https://studio.code.org/courses
-* https://www.codeavengers.com/
+* https://codeavengers.com/
 * https://thimble.mozilla.org/en-US/
-* https://www.codesters.com/
+* https://codesters.com/
 * http://mammothinteractive.com/
 * https://dash.generalassemb.ly/
-* http://www.learnjavaonline.org/
+* http://learnjavaonline.org/
 * https://edabit.com/
 * https://free.codebashing.com/
+* https://coursera.org/
+* https://skillshare.com
+
 
 ## Learning apps
 
