@@ -11,7 +11,7 @@ Welcome to the code-companion wiki!
 
 * https://teamtreehouse.com/
 * https://egghead.io
-* https://codecademy.com/
+* https://codecademy.com/ — http://pro.codecademy.com/build-web-apps/
 * https://laracasts.com
 * https://codeschool.com
 * https://eventedmind.com
@@ -25,3 +25,4 @@ Welcome to the code-companion wiki!
 
 * https://sketchapp.com/learn/documentation/
 * https://www.mapbox.com/help/
+* https://www.gitbook.com/
