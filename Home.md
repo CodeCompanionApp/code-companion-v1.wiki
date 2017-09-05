@@ -29,6 +29,7 @@ Welcome to the code-companion wiki!
 * http://mammothinteractive.com/
 * https://dash.generalassemb.ly/
 * http://www.learnjavaonline.org/
+* https://edabit.com/
 
 ## Learning apps
 
