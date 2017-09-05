@@ -8,6 +8,7 @@ Welcome to the code-companion wiki!
 * https://try.github.io/
 * http://kidsruby.com/
 * http://www.kogics.net/kojo
+* http://swirlstats.com/
 
 ## Online Learning
 
