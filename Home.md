@@ -6,6 +6,8 @@ Welcome to the code-companion wiki!
 * https://nodeschool.io/
 * http://rubykoans.com/
 * https://try.github.io/
+* http://kidsruby.com/
+* http://www.kogics.net/kojo
 
 ## Online Learning
 
@@ -20,9 +22,31 @@ Welcome to the code-companion wiki!
 * https://khanacademy.com
 * https://mijingo.com
 * https://tutsplus.com
+* https://studio.code.org/courses
+* https://www.codeavengers.com/
+* https://thimble.mozilla.org/en-US/
+* https://www.codesters.com/
+* http://mammothinteractive.com/
+* https://dash.generalassemb.ly/
 
-# Nice documentation (design/structure/etc)
+## Learning apps
+
+* https://www.gethopscotch.com/
+* https://www.enki.com/
+* https://www.sololearn.com/Codes/
+* https://www.programminghub.io/
+* https://getmimo.com/
+* https://www.apple.com/ca/swift/playgrounds/
+* https://play.google.com/store/apps/details?id=trycodehub.com
+* https://www.getpy.com/
+
+## Nice documentation (design/structure/etc)
 
 * https://sketchapp.com/learn/documentation/
 * https://www.mapbox.com/help/
 * https://www.gitbook.com/
+
+## Bootcamps
+
+* https://www.lighthouselabs.ca/
+* https://generalassemb.ly
