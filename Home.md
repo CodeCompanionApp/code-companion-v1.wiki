@@ -10,6 +10,8 @@ Welcome to the code-companion wiki!
 * http://www.kogics.net/kojo
 * http://swirlstats.com/
 
+* http://training.play-with-docker.com/
+
 ## Online Learning
 
 * https://teamtreehouse.com/
