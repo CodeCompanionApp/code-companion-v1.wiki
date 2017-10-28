@@ -14,6 +14,7 @@ Welcome to the code-companion wiki!
 
 ## Online Learning
 
+* http://progate.com/ (NEW)
 * https://teamtreehouse.com/
 * https://egghead.io
 * https://codecademy.com/ — http://pro.codecademy.com/build-web-apps/
