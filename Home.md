@@ -9,7 +9,6 @@ Welcome to the code-companion wiki!
 * http://kidsruby.com/
 * http://www.kogics.net/kojo
 * http://swirlstats.com/
-
 * http://training.play-with-docker.com/
 
 ## Online Learning
